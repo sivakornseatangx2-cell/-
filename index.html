@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CodePlayground TH – เรียนเขียนโปรแกรมหลายภาษา</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;font-family:"Prompt",system-ui;background:#0f172a;color:#e5e7eb}
+    a{text-decoration:none;color:inherit}
+    header{background:#111827;position:sticky;top:0;z-index:10}
+    .wrap{max-width:1100px;margin:auto;padding:16px}
+    .nav{display:flex;gap:18px;align-items:center}
+    .logo{font-weight:700;color:#22d3ee}
+    .spacer{flex:1}
+    .btn{padding:8px 12px;border:1px solid #263144;border-radius:8px}
+    .hero{text-align:center;padding:40px 16px}
+    .hero h1{margin:0 0 8px;font-size:32px}
+    .hero p{margin:0;color:#9ca3af}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:#111827;border:1px solid #1f2937;border-radius:10px;padding:16px}
+    .lang-header{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+    .lang-header img{width:28px;height:28px;object-fit:contain}
+    .tag{display:inline-block;font-size:12px;background:#22d3ee;color:#0f172a;padding:2px 8px;border-radius:999px}
+    .tag.c{background:#a78bfa}
+    .tag.js{background:#f59e0b}
+    .tag.java{background:#ef4444}
+    .pill{display:inline-block;font-size:12px;color:#9ca3af;border:1px solid #293245;border-radius:999px;padding:4px 8px;margin:4px 4px 0 0}
+    .code{background:#0a0f1a;border:1px solid #1f2937;border-radius:8px;padding:12px;overflow:auto;margin-top:12px}
+    pre{margin:0;font-size:13px;line-height:1.4}
+    footer{text-align:center;padding:20px;color:#9ca3af;border-top:1px solid #1f2937;margin-top:40px}
+    select{padding:6px;border-radius:6px;border:1px solid #263144;background:#111827;color:#e5e7eb}
+    .solution{display:none;margin-top:10px}
+    .show-btn{margin-top:8px;padding:4px 8px;border:1px solid #263144;border-radius:6px;background:#1f2937;color:#e5e7eb;cursor:pointer}
+    .desc{font-size:14px;color:#9ca3af;margin-bottom:10px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">CodePlayground TH</div>
+      <a href="#courses" class="btn">รายวิชา</a>
+      <a href="#practice" class="btn">แบบฝึกหัด</a>
+      <div class="spacer"></div>
+      <a class="btn" href="#">เข้าสู่ระบบ</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>เรียนเขียนโปรแกรมหลายภาษา</h1>
+    <p>Python, C, JavaScript, Java — เริ่มจากพื้นฐานจนสร้างโปรเจ็กต์จริง</p>
+  </section>
+
+  <section class="wrap" id="courses">
+    <div class="grid">
+      <article class="card">
+        <div class="lang-header">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo">
+          <span class="tag">Python</span>
+        </div>
+        <h3>Python พื้นฐาน</h3>
+        <div class="desc">Python เป็นภาษาที่อ่านง่าย เขียนง่าย นิยมใช้ในงาน Data Science, AI, Web และเหมาะกับผู้เริ่มต้น</div>
+        <div class="pill">ตัวแปร</div><div class="pill">if/for</div><div class="pill">ฟังก์ชัน</div>
+        <div class="code">
+<pre><code># Hello Python
+name = "World"
+for i in range(3):
+    print(f"Hello, {name}! #{i+1}")
+</code></pre>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="lang-header">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C Logo">
+          <span class="tag c">C</span>
+        </div>
+        <h3>C พื้นฐาน</h3>
+        <div class="desc">C เป็นภาษาระดับต่ำที่มีประสิทธิภาพสูง ใช้สร้างระบบปฏิบัติการ โปรแกรมฝังตัว และเป็นพื้นฐานของหลายภาษา</div>
+        <div class="pill">for loop</div><div class="pill">pointer</div>
+        <div class="code">
+<pre><code>#include &lt;stdio.h&gt;
+int main(){
+    int sum = 0;
+    for(int i=1;i<=5;i++) sum += i;
+    printf("sum = %d\n", sum);
+    return 0;
+}</code></pre>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="lang-header">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Logo">
+          <span class="tag js">JavaScript</span>
+        </div>
+        <h3>JavaScript พื้นฐาน</h3>
+        <div class="desc">JavaScript เป็นภาษาหลักของการพัฒนาเว็บฝั่งผู้ใช้ ใช้ทำหน้าเว็บโต้ตอบและแอปพลิเคชัน</div>
+        <div class="pill">array</div><div class="pill">function</div>
+        <div class="code">
+<pre><code>// เพิ่ม item ลง array
+const list = [];
+function addItem(x){ list.push(x); console.log(list); }
+addItem("Hello");
+</code></pre>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="lang-header">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java Logo">
+          <span class="tag java">Java</span>
+        </div>
+        <h3>Java พื้นฐาน</h3>
+        <div class="desc">Java เป็นภาษาที่เน้น OOP ใช้พัฒนาแอป Android, แอปองค์กร และระบบข้ามแพลตฟอร์ม</div>
+        <div class="pill">class</div><div class="pill">method</div>
+        <div class="code">
+<pre><code>public class Hello {
+  public static void main(String[] args) {
+    System.out.println("Hello, Java!");
+  }
+}
+</code></pre>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="practice" style="margin-top:28px">
+    <h2>เลือกภาษาเพื่อดูแบบฝึกหัด</h2>
+    <select id="practiceSelect">
+      <option value="">-- เลือกภาษา --</option>
+      <option value="python">Python</option>
+      <option value="c">C</option>
+      <option value="js">JavaScript</option>
+      <option value="java">Java</option>
+    </select>
+
+    <div id="practiceContent" style="margin-top:20px"></div>
+  </section>
+
+  <footer>
+    © 2025 CodePlayground TH • ไม่ใช้ AI
+  </footer>
+
+  <script>
+    const practiceData = {
+      python: [
+        {
+          title: "FizzBuzz",
+          desc: "พิมพ์เลข 1–100 ถ้าเป็นพหุคูณของ 3 ให้พิมพ์ Fizz ของ 5 ให้พิมพ์ Buzz ถ้าเป็นทั้งคู่ให้พิมพ์ FizzBuzz",
+          solution: `for i in range(1,101):
+  if i%3==0 and i%5==0: print("FizzBuzz")
+  elif i%3==0: print("Fizz")
+  elif i%5==0: print("Buzz")
+  else: print(i)`
+        }
+      ],
+      c: [
+        {
+          title: "หาค่าเฉลี่ย",
+          desc: "รับจำนวน n และตัวเลข n ตัว คำนวณค่าเฉลี่ยทศนิยม 2 ตำแหน่ง",
+          solution: `#include <stdio.h>
+int main(){
+  int n; scanf("%d", &n);
+  double sum=0, x;
+  for(int i=0;i<n;i++){ scanf("%lf", &x); sum+=x; }
+  printf("%.2lf\\n", sum/n);
+  return 0;
+}`
+        }
+      ],
+      js: [
+        {
+          title: "ตัวนับคลิก",
+          desc: "สร้างปุ่มนับจำนวนคลิกและแสดงผล",
+          solution: `let count = 0;
+document.querySelector("#btn").onclick = () => {
+  count++;
+  document.querySelector("#out").innerText = count;
+};`
+        }
+      ],
+      java: [
+        {
+          title: "แสดงข้อความ 5 ครั้ง",
+          desc: "เขียนโปรแกรมแสดง 'Hello Java' 5 ครั้ง",
+          solution: `public class HelloLoop {
+  public static void main(String[] args) {
+    for(int i=1;i<=5;i++){
+      System.out.println("Hello Java");
+    }
+  }
+}`
+        }
+      ]
+    };
+
+    document.getElementById('practiceSelect').addEventListener('change', function(){
+      const lang = this.value;
+      const container = document.getElementById('practiceContent');
+      container.innerHTML = '';
+      if(practiceData[lang]){
+        practiceData[lang].forEach((item, idx)=>{
+          const card = document.createElement('div');
+          card.className = 'card';
+          card.innerHTML = `<h3>${item.title}</h3>
+            <p>${item.desc}</p>
+            <button class="show-btn" data-idx="${idx}">ดูเฉลย</button>
+            <div class="solution"><div class="code"><pre><code>${item.solution}</code></pre></div></div>`;
+          container.appendChild(card);
+        });
+
+        container.querySelectorAll('.show-btn').forEach(btn=>{
+          btn.addEventListener('click', function(){
+            const sol = this.nextElementSibling;
+            sol.style.display = sol.style.display==='block' ? 'none' : 'block';
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
